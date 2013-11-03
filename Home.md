@@ -1,1 +1,13 @@
 Welcome to the greenteam331-lab wiki!
+
+This coding exercise, has a purpose to show how to use JAVA RMI & SQLite3.
+
+There are **2 Fix** and **6 ToDo** for JAVA RMI 
+* RMI Server -> Create your own registry [7]
+* RMI Client -> Connect to your own registry [7]
+* Create the proper code for the Interface's implementation to make it work properly. [8]
+
+There are **3 ToDo** for SQLite, 
+* INSERT [10]
+* UPDATE [10]
+* DELETE [10]
