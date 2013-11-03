@@ -7,7 +7,7 @@ There are **2 Fix** and **6 ToDo** for [JAVA RMI](https://github.com/lembang/gre
 * RMI Client -> Connect to your own registry [7]
 * Create the proper code for the Interface's implementation to make it work properly. [8]
 
-There are **3 ToDo** for SQLite, 
+There are **3 ToDo** for [SQLite](https://github.com/lembang/greenteam331-lab/wiki/SQLite), 
 * INSERT [10]
 * UPDATE [10]
 * DELETE [10]
