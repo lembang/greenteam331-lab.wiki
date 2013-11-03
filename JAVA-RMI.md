@@ -6,3 +6,4 @@ Java Remote Method Invocation (Java RMI) enables the programmer to create distri
 ***
 If you still didn't get it from the diagram above, this is a nice tutorial  
 [http://www.eg.bucknell.edu/~cs379/DistributedSystems/rmi_tut.html](RMI Tutorial)
+This is [an example](http://example.com/ "Title") inline link.
