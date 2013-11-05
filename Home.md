@@ -24,4 +24,4 @@ There are **3 ToDo** for [SQLite](https://github.com/lembang/greenteam331-lab/wi
 **What to hand in?**
 ***
 All the files insider the backbone package, tar them with the command  
-_tar -czvf backbone_123456789.tar.gz backbone_
+_tar -czvf backbone_123456789.tar.gz backbone/
