@@ -1,6 +1,7 @@
 Welcome to the greenteam331-lab wiki!
 
-This coding exercise, has a purpose to show how to use JAVA RMI & SQLite3. 
+This coding exercise, has a purpose to show how to use JAVA RMI & SQLite3. RMI is a remote method invocation one of the alternatives to do a network programming on Java.
+SQLite 3 is a database file, which is lite but also powerful, hoping if any of the group need a client-server application and database, they can learn or refer from this lab exercise.
 ***
 **First thing to do:**  
 1. cd /workspace  
@@ -22,3 +23,5 @@ There are **3 ToDo** for [SQLite](https://github.com/lembang/greenteam331-lab/wi
 
 **What to hand in?**
 ***
+All the files insider the backbone package, tar them with the command  
+_tar -czvf backbone_123456789.tar.gz backbone_
