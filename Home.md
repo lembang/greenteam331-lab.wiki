@@ -1,6 +1,6 @@
 Welcome to the greenteam331-lab wiki!
 
-This coding exercise, has a purpose to show how to use JAVA RMI & SQLite3.
+This coding exercise, has a purpose to show how to use JAVA RMI & SQLite3. 
 ***
 **First thing to do:**  
 1. cd /workspace  
@@ -17,3 +17,8 @@ There are **3 ToDo** for [SQLite](https://github.com/lembang/greenteam331-lab/wi
 * INSERT
 * UPDATE
 * DELETE
+
+***
+
+**What to hand in?**
+***
