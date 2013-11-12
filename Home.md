@@ -25,5 +25,5 @@ Small fix on DBConn class, change the db path to specific location match with th
 **What to hand in?**
 ***
 All the files insider the backbone package, tar them with the command  
-Submit RMIClient_123456789.java, RMIServer_123456789.java, RemoteImpl_123456789.java, you can tar them so less trouble for you, but Julie wants you to submit each file, so it less trouble for her..so...
+Submit frmClient_123456789.java, frmServer_123456789.java, DBConnection_12345678.java RMIClient_123456789.java, RMIServer_123456789.java, RemoteImpl_123456789.java, you can tar them so less trouble for you, but Julie wants you to submit each file, so it less trouble for her..so...
 up to you how to submit it.
